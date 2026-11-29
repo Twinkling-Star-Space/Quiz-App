@@ -1,16 +1,75 @@
-# React + Vite
+# Quiz App 🎯
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple and interactive Quiz Application that allows users to test their knowledge by answering multiple-choice questions. The application provides an easy-to-use interface and displays the user's score based on their answers.
 
-Currently, two official plugins are available:
+## 🚀 Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- Multiple-choice questions.
+- Interactive and user-friendly interface.
+- Instant answer selection.
+- Score calculation.
+- Final score display.
+- Simple and responsive design.
 
-## React Compiler
+## 🛠️ Technologies Used
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- HTML – Structure of the application.
+- CSS – Styling and layout.
+- JavaScript – Application logic and interactivity.
+- React - Javascript frameworks
 
-## Expanding the ESLint configuration
+## 📂 Project Structure
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```text
+Quiz-App/
+│
+├── index.html       # Main HTML file
+├── style.css        # Stylesheet
+├── script.js        # JavaScript functionality
+└── README.md        # Project documentation
+```
+
+## ⚙️ How to Run
+
+1. Clone this repository:
+
+   ```bash
+   git clone https://github.com/twinkling-star-space/quiz-app.git
+   ```
+
+2. Navigate to the project directory:
+
+   ```bash
+   cd quiz-app
+   ```
+
+3. Open `index.html` in your web browser.
+
+4. Start answering the questions and test your knowledge!
+
+## 🎮 How It Works
+
+1. Start the quiz.
+2. Read each question carefully.
+3. Select your preferred answer.
+4. Proceed through the questions.
+5. View your final score after completing the quiz.
+
+## 🔮 Future Improvements
+
+- Add different quiz categories.
+- Introduce difficulty levels.
+- Add a countdown timer.
+- Store users' scores and quiz history.
+- Add a leaderboard system.
+- Allow users to create custom quizzes.
+
+## 👨‍💻 Author
+
+**Diplal Thakur Barhi**
+
+GitHub: [Your GitHub Profile](https://github.com/twinkling-star-space)
+
+---
+
+⭐ If you find this project useful, consider giving it a star!

@@ -23,6 +23,11 @@ function Quiz() {
             question: "What is your district Name?",
             options: ["Dhanusha", "Jhapa", "Kathmandu", "Bara"],
             answer: "Dhanusha",
+        },
+        {
+            question: "What is your IOE Rank?",
+            options: ["1-30", "31-60", "61-90", "91-120"],
+            answer: "1-30",
         }
     ];
 
